@@ -1,0 +1,193 @@
+{
+  "title": "水瓶 · 排版示例",
+  "subtitle": "图标与位置仅演示排版，请自行编辑",
+  "version": "Ver 12.6",
+  "warning": "图标与位置仅演示排版，请自行编辑",
+  "combos": [
+    {
+      "title": "示例 1",
+      "icons": [
+        {
+          "name": "爱溢之姬",
+          "priority": 1,
+          "source": "A"
+        },
+        {
+          "name": "暗杀宣言",
+          "priority": 2,
+          "source": "B"
+        },
+        {
+          "name": "安度西亚",
+          "priority": 3,
+          "source": "C"
+        }
+      ],
+      "note": "点击图标替换装备"
+    },
+    {
+      "title": "示例 2",
+      "icons": [
+        {
+          "name": "阿波菲斯",
+          "priority": 1,
+          "source": "A"
+        },
+        {
+          "name": "暗影潜行者",
+          "priority": 2,
+          "source": "B"
+        },
+        {
+          "name": "阿克夏记录",
+          "priority": 3,
+          "source": "C"
+        }
+      ],
+      "note": "点击图标替换装备"
+    },
+    {
+      "title": "示例 3",
+      "icons": [
+        {
+          "name": "阿库娜",
+          "priority": 1,
+          "source": "A"
+        },
+        {
+          "name": "暗中观察",
+          "priority": 2,
+          "source": "B"
+        },
+        {
+          "name": "阿修罗怒斩",
+          "priority": 3,
+          "source": "C"
+        }
+      ],
+      "note": "点击图标替换装备"
+    }
+  ],
+  "builds": [
+    {
+      "title": "示例 1",
+      "icons": [
+        {
+          "name": "阿修罗之怒",
+          "priority": 1,
+          "source": "A"
+        },
+        {
+          "name": "傲慢之理",
+          "priority": 2,
+          "source": "B"
+        },
+        {
+          "name": "艾尔瓦加尔",
+          "priority": 3,
+          "source": "C"
+        },
+        {
+          "name": "巴巴托斯",
+          "priority": 1,
+          "source": "D"
+        }
+      ],
+      "note": "点击图标替换装备"
+    },
+    {
+      "title": "示例 2",
+      "icons": [
+        {
+          "name": "爱溢之姬",
+          "priority": 1,
+          "source": "A"
+        },
+        {
+          "name": "爱的便当",
+          "priority": 2,
+          "source": "B"
+        },
+        {
+          "name": "安度西亚",
+          "priority": 3,
+          "source": "C"
+        },
+        {
+          "name": "暧昧气氛",
+          "priority": 1,
+          "source": "D"
+        }
+      ],
+      "note": "点击图标替换装备"
+    },
+    {
+      "title": "示例 3",
+      "icons": [
+        {
+          "name": "阿波菲斯",
+          "priority": 1,
+          "source": "A"
+        },
+        {
+          "name": "安魂弥撒",
+          "priority": 2,
+          "source": "B"
+        },
+        {
+          "name": "阿克夏记录",
+          "priority": 3,
+          "source": "C"
+        },
+        {
+          "name": "暗杀宣言",
+          "priority": 1,
+          "source": "D"
+        }
+      ],
+      "note": "点击图标替换装备"
+    },
+    {
+      "title": "示例 4",
+      "icons": [
+        {
+          "name": "阿库娜",
+          "priority": 1,
+          "source": "A"
+        },
+        {
+          "name": "暗影潜行者",
+          "priority": 2,
+          "source": "B"
+        },
+        {
+          "name": "阿修罗怒斩",
+          "priority": 3,
+          "source": "C"
+        },
+        {
+          "name": "暗中观察",
+          "priority": 1,
+          "source": "D"
+        }
+      ],
+      "note": "点击图标替换装备"
+    }
+  ],
+  "details": [
+    "点击图标替换装备",
+    "可调整图标的排列顺序",
+    "在备注区补充来源",
+    "导出前检查标题和版本",
+    "点击图标替换装备"
+  ],
+  "aside": [
+    "点击图标替换装备",
+    "可调整图标的排列顺序",
+    "在备注区补充来源",
+    "导出前检查标题和版本",
+    "点击图标替换装备"
+  ],
+  "footer": "图标与位置仅演示排版，请自行编辑",
+  "pageNumber": "12.6"
+}

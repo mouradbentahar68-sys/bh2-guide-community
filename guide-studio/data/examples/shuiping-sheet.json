@@ -1,0 +1,264 @@
+{
+  "title": "水瓶 · 排版示例",
+  "subtitle": "图标与位置仅演示排版，请自行编辑",
+  "version": {
+    "ver": "Ver 13.5"
+  },
+  "core": {
+    "items": [
+      {
+        "name": "阿修罗之怒",
+        "label": "阿修罗之怒",
+        "key": "122",
+        "source": "A",
+        "priority": "核",
+        "stars": 6
+      },
+      {
+        "name": "暗杀宣言",
+        "label": "暗杀宣言",
+        "key": "4348",
+        "source": "B",
+        "priority": 2,
+        "stars": 7
+      }
+    ],
+    "note": "点击图标替换装备"
+  },
+  "columns": [
+    {
+      "title": "衣",
+      "items": [
+        {
+          "name": "爱神的诞生",
+          "key": "4533",
+          "source": "A",
+          "priority": 1,
+          "label": "爱神的诞生"
+        },
+        {
+          "name": "暗夜蔷薇",
+          "key": "1637",
+          "source": "B",
+          "priority": 2,
+          "stars": 5,
+          "label": "暗夜蔷薇"
+        },
+        {
+          "name": "闇夜契约",
+          "key": "3469",
+          "source": "C",
+          "priority": 3,
+          "label": "闇夜契约"
+        },
+        {
+          "name": "八重画夜",
+          "key": "711",
+          "source": "D",
+          "priority": 1,
+          "label": "八重画夜"
+        },
+        {
+          "name": "八重音姬",
+          "key": "862",
+          "source": "E",
+          "priority": 2,
+          "stars": 5,
+          "label": "八重音姬"
+        }
+      ]
+    },
+    {
+      "title": "主C",
+      "items": [
+        {
+          "name": "艾尔瓦加尔",
+          "key": "3074",
+          "source": "A",
+          "label": "艾尔瓦加尔"
+        },
+        {
+          "name": "爱溢之姬",
+          "key": "21042",
+          "source": "B",
+          "priority": 2,
+          "label": "爱溢之姬"
+        },
+        {
+          "name": "安度西亚",
+          "key": "3797",
+          "source": "C",
+          "priority": 3,
+          "label": "安度西亚"
+        }
+      ]
+    },
+    {
+      "title": "辅助",
+      "items": [
+        {
+          "name": "阿波菲斯",
+          "key": "2867",
+          "source": "A",
+          "priority": "核",
+          "stars": 6,
+          "label": "阿波菲斯"
+        },
+        {
+          "name": "阿克夏记录",
+          "key": "2520",
+          "source": "B",
+          "priority": 2,
+          "label": "阿克夏记录"
+        },
+        {
+          "name": "阿库娜",
+          "key": "1231",
+          "source": "C",
+          "priority": 3,
+          "stars": 6,
+          "label": "阿库娜"
+        },
+        {
+          "name": "阿修罗怒斩",
+          "key": "675",
+          "source": "D",
+          "priority": 1,
+          "label": "阿修罗怒斩"
+        },
+        {
+          "name": "阿修罗之怒",
+          "key": "122",
+          "source": "E",
+          "priority": 2,
+          "stars": 6,
+          "label": "阿修罗之怒"
+        },
+        {
+          "name": "艾尔瓦加尔",
+          "key": "3074",
+          "source": "F",
+          "priority": 3,
+          "stars": 6,
+          "label": "艾尔瓦加尔"
+        }
+      ]
+    }
+  ],
+  "badges": [
+    {
+      "name": "暗影潜行者",
+      "key": "2263",
+      "source": "A",
+      "priority": 1,
+      "label": "暗影潜行者"
+    },
+    {
+      "name": "暗中观察",
+      "key": "2022",
+      "source": "B",
+      "priority": 2,
+      "label": "暗中观察"
+    },
+    {
+      "name": "傲慢之理",
+      "key": "673",
+      "source": "C",
+      "priority": 3,
+      "label": "傲慢之理"
+    },
+    {
+      "name": "巴巴托斯",
+      "key": "3362",
+      "source": "D",
+      "priority": 1,
+      "stars": 6,
+      "label": "巴巴托斯"
+    },
+    {
+      "name": "爱的便当",
+      "key": "40248",
+      "source": "E",
+      "priority": 2,
+      "label": "爱的便当"
+    },
+    {
+      "name": "暧昧气氛",
+      "key": "40264",
+      "source": "F",
+      "priority": 3,
+      "stars": 6,
+      "label": "暧昧气氛"
+    },
+    {
+      "name": "安魂弥撒",
+      "key": "3162",
+      "source": "G",
+      "priority": 1,
+      "stars": 7,
+      "label": "安魂弥撒",
+      "note": "点击图标替换装备"
+    }
+  ],
+  "familiars": [
+    {
+      "name": "八重凛",
+      "key": "4142",
+      "stars": 6,
+      "label": "八重凛"
+    },
+    {
+      "name": "八重樱",
+      "key": "777",
+      "stars": 7,
+      "label": "八重樱"
+    },
+    {
+      "name": "阿拉迪雅",
+      "key": "967",
+      "stars": 6,
+      "label": "阿拉迪雅",
+      "note": "点击图标替换装备"
+    }
+  ],
+  "characters": [
+    {
+      "name": "布洛妮娅·扎伊切克",
+      "key": "char-bronya",
+      "label": "大鸭"
+    },
+    {
+      "name": "蒂亚拉·星灯",
+      "key": "char-tiara",
+      "label": "蒂亚拉"
+    },
+    {
+      "name": "无色辉火",
+      "key": "char-kika",
+      "label": "辉火"
+    },
+    {
+      "name": "阿库莉亚·赫萝普特",
+      "key": "char-akulia",
+      "label": "阿库"
+    }
+  ],
+  "notes": [
+    "点击图标替换装备",
+    "可调整图标的排列顺序",
+    "在备注区补充来源"
+  ],
+  "game": "崩坏学园2",
+  "portrait": "/assets/spirits/aquarius-bg.webp",
+  "theme": {
+    "accent": "#8d78d2"
+  },
+  "loadout": {
+    "active": [],
+    "passive": [],
+    "link": [],
+    "notes": [
+      "在编辑器中添加技能图标"
+    ]
+  }
+}

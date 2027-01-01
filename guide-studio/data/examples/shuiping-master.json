@@ -1,0 +1,251 @@
+{
+  "title": "水瓶 · 排版示例",
+  "warning": "图标与位置仅演示排版，请自行编辑",
+  "version": {
+    "update": "最后更新版本",
+    "en": "Winter's Promise",
+    "cn": "绒冬之约",
+    "ver": "Ver 13.5"
+  },
+  "core": {
+    "label": "图标示例",
+    "items": [
+      {
+        "name": "阿波菲斯",
+        "label": "阿波菲斯",
+        "priority": "核"
+      },
+      {
+        "name": "爱的便当",
+        "label": "爱的便当",
+        "priority": "核"
+      }
+    ]
+  },
+  "formula": [
+    {
+      "name": "阿克夏记录",
+      "label": "阿克夏记录",
+      "priority": 1,
+      "source": "A"
+    },
+    {
+      "name": "暧昧气氛",
+      "label": "暧昧气氛",
+      "priority": 2,
+      "source": "B"
+    },
+    {
+      "name": "阿库娜",
+      "label": "阿库娜",
+      "priority": 3,
+      "source": "C"
+    },
+    {
+      "name": "安魂弥撒",
+      "label": "安魂弥撒",
+      "priority": 1,
+      "source": "D"
+    },
+    {
+      "name": "阿修罗怒斩",
+      "label": "阿修罗怒斩",
+      "priority": 2,
+      "source": "E"
+    },
+    {
+      "name": "暗杀宣言",
+      "label": "暗杀宣言",
+      "priority": 3,
+      "source": "F"
+    },
+    {
+      "name": "阿修罗之怒",
+      "label": "阿修罗之怒",
+      "priority": 1,
+      "source": "G"
+    }
+  ],
+  "sets": [
+    {
+      "label": "示例 1",
+      "icons": [
+        {
+          "name": "艾尔瓦加尔"
+        },
+        {
+          "name": "暗影潜行者"
+        },
+        {
+          "name": "爱溢之姬"
+        },
+        {
+          "name": "暗中观察"
+        },
+        {
+          "name": "安度西亚"
+        },
+        {
+          "name": "傲慢之理"
+        },
+        {
+          "name": "阿波菲斯"
+        }
+      ],
+      "note": "点击图标替换装备"
+    },
+    {
+      "label": "示例 2",
+      "icons": [
+        {
+          "name": "阿克夏记录"
+        },
+        {
+          "name": "巴巴托斯"
+        },
+        {
+          "name": "阿库娜"
+        },
+        {
+          "name": "爱的便当"
+        },
+        {
+          "name": "阿修罗怒斩"
+        },
+        {
+          "name": "暧昧气氛"
+        },
+        {
+          "name": "阿修罗之怒"
+        }
+      ],
+      "note": "点击图标替换装备"
+    }
+  ],
+  "categories": [
+    {
+      "title": "分组 1",
+      "icons": [
+        {
+          "name": "艾尔瓦加尔",
+          "priority": 1,
+          "source": "A"
+        },
+        {
+          "name": "安魂弥撒",
+          "priority": 2,
+          "source": "B"
+        }
+      ],
+      "note": "点击图标替换装备"
+    },
+    {
+      "title": "分组 2",
+      "icons": [
+        {
+          "name": "爱溢之姬",
+          "priority": 1,
+          "source": "A"
+        },
+        {
+          "name": "暗杀宣言",
+          "priority": 2,
+          "source": "B"
+        },
+        {
+          "name": "安度西亚",
+          "priority": 3,
+          "source": "C"
+        },
+        {
+          "name": "暗影潜行者",
+          "priority": 1,
+          "source": "D"
+        }
+      ],
+      "note": "点击图标替换装备"
+    },
+    {
+      "title": "分组 3",
+      "icons": [
+        {
+          "name": "阿波菲斯",
+          "priority": 1,
+          "source": "A"
+        },
+        {
+          "name": "暗中观察",
+          "priority": 2,
+          "source": "B"
+        },
+        {
+          "name": "阿克夏记录",
+          "priority": 3,
+          "source": "C"
+        },
+        {
+          "name": "傲慢之理",
+          "priority": 1,
+          "source": "D"
+        }
+      ],
+      "note": "点击图标替换装备"
+    },
+    {
+      "title": "分组 4",
+      "icons": [
+        {
+          "name": "阿库娜"
+        },
+        {
+          "name": "巴巴托斯"
+        },
+        {
+          "name": "阿修罗怒斩"
+        },
+        {
+          "name": "爱的便当"
+        }
+      ],
+      "note": "点击图标替换装备"
+    }
+  ],
+  "details": {
+    "groups": [
+      {
+        "label": "主动",
+        "icons": [
+          {
+            "name": "阿修罗之怒"
+          }
+        ]
+      },
+      {
+        "label": "被动",
+        "icons": [
+          {
+            "name": "艾尔瓦加尔"
+          },
+          {
+            "name": "暧昧气氛"
+          },
+          {
+            "name": "爱溢之姬"
+          }
+        ]
+      }
+    ],
+    "link": [
+      {
+        "name": "安度西亚"
+      },
+      {
+        "name": "安魂弥撒"
+      }
+    ],
+    "notes": [
+      "点击图标替换装备",
+      "可调整图标的排列顺序"
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>崩坏学园2 社区图鉴</title>
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">崩坏学园2<span>社区版</span></div>
+    <nav class="tabs" id="tabs" aria-label="主导航">
+      <button class="tab is-active" data-tab="dex">图鉴</button>
+      <button class="tab" data-tab="guides">攻略</button>
+    </nav>
+    <div class="topbar-right">
+      <span class="version" id="version"></span>
+      <button class="icon-btn" id="theme-btn" aria-label="切换主题"></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="dex-panel" class="panel">
+      <div class="toolbar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
+          <input id="search-input" type="search" placeholder="搜索装备名、编号或技能" autocomplete="off" spellcheck="false">
+        </label>
+        <button class="icon-btn image-search-btn" id="image-search-btn" type="button" title="以图搜图（支持粘贴）" aria-label="以图搜图">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"></rect><circle cx="9" cy="10" r="1.6"></circle><path d="m4 17 4.5-4 3.5 3 2.5-2 5.5 5"></path></svg>
+        </button>
+        <div class="filters">
+          <div class="seg" id="type-seg" role="group" aria-label="装备类型"></div>
+          <select id="rarity-select" aria-label="星级"></select>
+          <select id="base-select" aria-label="武器类型"></select>
+          <select id="series-select" aria-label="系别"></select>
+        </div>
+      </div>
+      <div class="listbar">
+        <span id="dex-count" class="count"></span>
+        <select id="sort-select" aria-label="排序">
+          <option value="rarity" selected>星级优先</option>
+          <option value="id">图鉴编号</option>
+          <option value="atk">满级攻击</option>
+          <option value="name">名称</option>
+        </select>
+      </div>
+      <div id="dex-grid" class="dex-grid" aria-live="polite"></div>
+      <div id="dex-sentinel" class="sentinel"></div>
+    </section>
+
+    <section id="guides-panel" class="panel" hidden>
+      <div class="guides-head">
+        <div>
+          <h1 class="guides-title">最新攻略<span id="guides-version" class="guides-version"></span></h1>
+          <p class="guides-source" id="guides-source">来源：米游社</p>
+        </div>
+        <button class="ghost-btn" id="guides-refresh" type="button">刷新</button>
+      </div>
+      <div class="seg guide-seg" id="guide-seg" role="tablist" aria-label="攻略分类"></div>
+      <div id="guides-body" class="guides-body" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <dialog id="detail-dialog" class="sheet" aria-label="装备详情"></dialog>
+
+
+  <dialog id="image-search-dialog" class="image-search" aria-label="以图搜图">
+    <div class="image-search-head">
+      <strong>以图搜图</strong>
+      <button class="icon-btn" id="image-search-close" type="button" aria-label="关闭">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+      </button>
+    </div>
+    <div class="image-search-body">
+      <div class="image-search-empty" id="image-search-empty">
+        <p class="image-search-empty-title">⌘V 粘贴图片</p>
+        <p class="image-search-hint">或拖图 / 选择文件</p>
+        <div class="image-search-actions">
+          <button class="ghost-btn primary" id="image-search-paste" type="button">粘贴图片</button>
+          <button class="text-btn" id="image-search-pick-empty" type="button">选择文件</button>
+        </div>
+        <span class="image-search-status" id="image-search-empty-status"></span>
+      </div>
+      <div class="image-search-crop" id="image-search-crop" hidden>
+        <div class="image-crop-stage" id="image-crop-stage">
+          <canvas id="image-crop-canvas"></canvas>
+          <div class="image-crop-box" id="image-crop-box" hidden></div>
+        </div>
+        <p class="image-search-hint">非方形图拖一个方框框住图标。</p>
+        <div class="image-search-actions">
+          <button class="text-btn" id="image-search-pick" type="button">换一张</button>
+          <button class="ghost-btn primary" id="image-search-run" type="button">搜索</button>
+          <span class="image-search-status" id="image-search-status"></span>
+        </div>
+        <div class="image-search-results" id="image-search-results"></div>
+      </div>
+    </div>
+    <input type="file" id="image-search-file" accept="image/*" hidden>
+  </dialog>
+
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
